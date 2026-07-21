@@ -254,6 +254,4 @@ The APIs were tested successfully using **Postman**.
 
 ## Author
 
-**Kush Gagrani**
-
-Backend Development Internship Assignment
+**Lakshya Gagrani**
